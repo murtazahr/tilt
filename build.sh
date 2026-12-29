@@ -6,6 +6,8 @@ swift build -c release --product Tilt
 APP=Tilt.app
 mkdir -p "$APP/Contents/MacOS"
 cp "$(swift build -c release --show-bin-path)/Tilt" "$APP/Contents/MacOS/Tilt"
+# Debug symbols contain the full path of the build folder, including the user name.
+strip -Sx "$APP/Contents/MacOS/Tilt"
 cat > "$APP/Contents/Info.plist" <<'P'
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
