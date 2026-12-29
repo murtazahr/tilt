@@ -1,0 +1,4 @@
+.build/
+Tilt.app/
+*.zip
+.DS_Store
