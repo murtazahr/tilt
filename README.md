@@ -83,3 +83,7 @@ Tilt.app/Contents/MacOS/Tilt -simulateAngle 60
 ```
 
 Apple doesn't officially support apps reading the lid angle or blurring the screen this way, so a macOS update could stop Tilt working. If that happens, please [open an issue](https://github.com/murtazahr/tilt/issues).
+
+## License
+
+Tilt is free to use, change and share under the [MIT License](LICENSE).
